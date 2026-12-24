@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Onko Chishin</title>
+<meta name="description" content="Onko Chishin (温故知新, expressão japonesa que significa 'estudar o passado para compreender o novo'). Podcast semanal em português, todo domingo de manhã, com cerca de 45 minutos: as principais notícias geopolíticas da semana no Brasil e no mundo, explicadas a partir do contexto e das nuances históricas por trás de cada tema — raízes de décadas, séculos ou milênios por trás de conflitos, alianças, crises e movimentos políticos. Em formato de conversa entre dois apresentadores, com múltiplos pontos de vista.">
+<link rel="alternate" type="application/rss+xml" title="Onko Chishin" href="feed.xml">
+<style>
+  body{margin:0;background:#0b0b0d;color:#e8e2d6;font-family:Georgia,"Times New Roman",serif;line-height:1.6}
+  main{max-width:720px;margin:0 auto;padding:40px 20px 60px;text-align:center}
+  img.cover{width:100%;max-width:560px;height:auto;border-radius:6px;box-shadow:0 10px 40px rgba(0,0,0,.6)}
+  h1{letter-spacing:.25em;font-weight:normal;margin:28px 0 6px}
+  .sub{color:#b8ad99;margin-top:0}
+  p.desc{text-align:left}
+  a{color:#e6c98a}
+  .rss{display:inline-block;margin-top:12px;padding:10px 22px;border:1px solid #e6c98a;border-radius:4px;text-decoration:none}
+  .episodes{text-align:left;margin-top:36px;border-top:1px solid #2a2a2e;padding-top:20px}
+  .episodes h2{font-weight:normal;letter-spacing:.1em;font-size:1.1em;color:#b8ad99}
+  .ep{margin:18px 0 28px}
+  .ep h3{font-weight:normal;margin:0 0 4px;font-size:1.05em}
+  .ep .date{color:#8f8676;font-size:.9em}
+  audio{width:100%;margin-top:8px}
+</style>
+</head>
+<body>
+<main>
+  <img class="cover" src="cover.jpg" width="2000" height="2000" alt="Capa do podcast Onko Chishin: a Terra vista do espaço à noite, com recortes de mapas antigos colados com fita sobre a América do Sul, a Europa e partes da Ásia e da África">
+  <h1>ONKO CHISHIN</h1>
+  <p class="sub">温故知新 · estudar o passado para compreender o novo</p>
+  <p class="desc">Onko Chishin (温故知新, expressão japonesa que significa 'estudar o passado para compreender o novo'). Podcast semanal em português, todo domingo de manhã, com cerca de 45 minutos: as principais notícias geopolíticas da semana no Brasil e no mundo, explicadas a partir do contexto e das nuances históricas por trás de cada tema — raízes de décadas, séculos ou milênios por trás de conflitos, alianças, crises e movimentos políticos. Em formato de conversa entre dois apresentadores, com múltiplos pontos de vista.</p>
+  <p class="desc"><strong>Quando:</strong> todo domingo de manhã, episódio de cerca de 45 minutos (estreia em 27/12/2026).<br>
+  <strong>Formato:</strong> conversa entre dois apresentadores, em português.<br>
+  <strong>Por:</strong> Artur Ururahy</p>
+  <p><a class="rss" href="feed.xml">Assinar o feed RSS</a></p>
+  <p><small>RSS: <a href="https://catu46.github.io/onko-chishin/feed.xml">https://catu46.github.io/onko-chishin/feed.xml</a></small></p>
+  <section class="episodes">
+    <h2>Episódios</h2>
+    <div id="lista"><p class="date">Carregando episódios…</p></div>
+  </section>
+</main>
+<script>
+(function(){
+  var lista = document.getElementById('lista');
+  function esc(s){var d=document.createElement('div');d.textContent=s||'';return d.innerHTML;}
+  fetch('feed.xml').then(function(r){return r.text();}).then(function(t){
+    var xml = new DOMParser().parseFromString(t, 'application/xml');
+    var items = xml.querySelectorAll('channel > item');
+    if(!items.length){lista.innerHTML='<p class="date">O primeiro episódio sai no domingo, 27/12/2026.</p>';return;}
+    var out='';
+    items.forEach(function(it){
+      var title = (it.querySelector('title')||{}).textContent || '';
+      var date = (it.querySelector('pubDate')||{}).textContent || '';
+      var enc = it.querySelector('enclosure');
+      var url = enc ? enc.getAttribute('url') : '';
+      var d = date ? new Date(date).toLocaleDateString('pt-BR',{day:'2-digit',month:'long',year:'numeric'}) : '';
+      out += '<div class="ep"><h3>'+esc(title)+'</h3><div class="date">'+esc(d)+'</div>'
+           + (url ? '<audio controls preload="none" src="'+esc(url)+'"></audio>' : '') + '</div>';
+    });
+    lista.innerHTML = out;
+  }).catch(function(){lista.innerHTML='<p class="date">Veja os episódios no <a href="feed.xml">feed RSS</a>.</p>';});
+})();
+</script>
+</body>
+</html>

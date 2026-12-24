@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Onko Chishin</title>
+    <link>https://catu46.github.io/onko-chishin/</link>
+    <language>pt-br</language>
+    <copyright>© 2026 Artur Ururahy</copyright>
+    <description>Onko Chishin (温故知新, expressão japonesa que significa 'estudar o passado para compreender o novo'). Podcast semanal em português, todo domingo de manhã, com cerca de 45 minutos: as principais notícias geopolíticas da semana no Brasil e no mundo, explicadas a partir do contexto e das nuances históricas por trás de cada tema — raízes de décadas, séculos ou milênios por trás de conflitos, alianças, crises e movimentos políticos. Em formato de conversa entre dois apresentadores, com múltiplos pontos de vista.</description>
+    <atom:link href="https://catu46.github.io/onko-chishin/feed.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 24 Dec 2026 05:12:00 +0000</lastBuildDate>
+    <itunes:author>Artur Ururahy</itunes:author>
+    <itunes:summary>Onko Chishin (温故知新, expressão japonesa que significa 'estudar o passado para compreender o novo'). Podcast semanal em português, todo domingo de manhã, com cerca de 45 minutos: as principais notícias geopolíticas da semana no Brasil e no mundo, explicadas a partir do contexto e das nuances históricas por trás de cada tema — raízes de décadas, séculos ou milênios por trás de conflitos, alianças, crises e movimentos políticos. Em formato de conversa entre dois apresentadores, com múltiplos pontos de vista.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:owner>
+      <itunes:name>Artur Ururahy</itunes:name>
+      <itunes:email>artur.u.gonzalez@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://catu46.github.io/onko-chishin/cover.jpg" />
+    <image>
+      <url>https://catu46.github.io/onko-chishin/cover.jpg</url>
+      <title>Onko Chishin</title>
+      <link>https://catu46.github.io/onko-chishin/</link>
+    </image>
+    <itunes:category text="News">
+      <itunes:category text="Politics" />
+    </itunes:category>
+    <itunes:category text="History" />
+  </channel>
+</rss>
