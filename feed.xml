@@ -7,7 +7,7 @@
     <copyright>© 2026 Artur Ururahy</copyright>
     <description>Onko Chishin (温故知新, expressão japonesa que significa 'estudar o passado para compreender o novo'). Podcast semanal em português, todo domingo de manhã, com cerca de 45 minutos: as principais notícias geopolíticas da semana no Brasil e no mundo, explicadas a partir do contexto e das nuances históricas por trás de cada tema — raízes de décadas, séculos ou milênios por trás de conflitos, alianças, crises e movimentos políticos. Em formato de conversa entre dois apresentadores.</description>
     <atom:link href="https://catu46.github.io/onko-chishin/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 05:12:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:31:13 +0000</lastBuildDate>
     <itunes:author>Artur Ururahy</itunes:author>
     <itunes:summary>Onko Chishin (温故知新, expressão japonesa que significa 'estudar o passado para compreender o novo'). Podcast semanal em português, todo domingo de manhã, com cerca de 45 minutos: as principais notícias geopolíticas da semana no Brasil e no mundo, explicadas a partir do contexto e das nuances históricas por trás de cada tema — raízes de décadas, séculos ou milênios por trás de conflitos, alianças, crises e movimentos políticos. Em formato de conversa entre dois apresentadores.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -26,5 +26,255 @@
       <itunes:category text="Politics" />
     </itunes:category>
     <itunes:category text="History" />
+    <item>
+      <title>Onko Chishin — quinta-feira, 24 de dezembro de 2026</title>
+      <link>https://catu46.github.io/onko-chishin/</link>
+      <guid isPermaLink="false">tag:catu46.github.io,2026-12-24:onko-chishin/ep-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Onko Chishin: edição semanal de domingo, de cerca de 45 minutos, com as principais notícias geopolíticas da semana no Brasil e no mundo e um mergulho no contexto histórico por trás de cada tema.
+
+Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+Episódio de estreia do Onko Chishin (温故知新, "estudar o passado para compreender o novo"), cobrindo as duas últimas semanas (10 a 24 de dezembro de 2026) da geopolítica do Brasil e do mundo. Em Israel, a posse de Gadi Eisenkot encerra a era Netanyahu com um governo de minoria, e o episódio volta a 1948, à Guerra dos Seis Dias, aos Acordos de Oslo e ao assassinato de Rabin para discutir, com o ECFR e o Serviço de Pesquisa do Congresso americano, quanto muda de fato. Em Cuba, a pressão militar e econômica dos Estados Unidos é lida a partir da Doutrina Monroe, da revolução de 1959, da Baía dos Porcos e da crise dos mísseis, com pontos de vista da Chatham House, do CSIS, da Brookings e a nota de repúdio do Itamaraty. No Brasil, o acordo sobre embaixadores com Washington é colocado ao lado da recusa em assinar a Declaração de Doral no G20 e da história de duzentos anos da relação bilateral, de Rio Branco à "política externa ativa e altiva". No radar: a trégua de Natal entre Rússia e Ucrânia, os ataques no Estreito de Ormuz e a prorrogação da trégua tarifária entre Estados Unidos e China.
+
+## Mundo 1 — Israel: Eisenkot assume e a era Netanyahu termina
+
+### Notícias da semana (últimas duas semanas)
+- Gadi Eisenkot sworn in as Israel's 15th prime minister, ousting Netanyahu — The Times of Israel (https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/)
+- Israel: New Prime Minister and Government (IN12764, 15/12/2026) — Congressional Research Service (https://www.everycrsreport.com/files/2026-12-15_IN12764_15723d7c5641ad23e9f2945247bf42006b3d26ff.html)
+- Israel Formed a New Government. Who's in It? — Council on Foreign Relations (https://www.cfr.org/articles/israel-formed-a-new-government-whos-in-it)
+- Gadi Eisenkot condena violência em protestos pró-Netanyahu em Israel — The Guardian (https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured)
+- Netanyahu promete manifestaciones hasta tumbar el Gobierno de Eisenkot — El País (https://elpais.com/internacional/2026-12-19/netanyahu-promete-manifestaciones-hasta-tumbar-el-gobierno-de-eisenkot-nuestra-existencia-esta-en-peligro.html)
+- Trump praises Eisenkot after their talks on Syria, Saudis, Iran; confirms plan to end U.S. aid — Jewish Telegraphic Agency (https://www.jta.org/2026/12/22/israel/trump-to-welcome-eisenkot-to-mar-a-lago)
+- EU's von der Leyen congratulates Israel's Eisenkot, says Europe ready to reset ties — Reuters (https://www.reuters.com/world/middle-east/eus-von-der-leyen-congratulates-new-israeli-pm-eisenkot-says-ready-reset-ties-2026-12-13/)
+
+### Contexto histórico
+- Israel — Encyclopaedia Britannica (https://www.britannica.com/place/Israel)
+- The Oslo Accords and the Arab-Israeli Peace Process — Office of the Historian, U.S. Department of State (https://history.state.gov/milestones/1993-2000/oslo)
+- Yitzhak Rabin — Encyclopaedia Britannica (https://www.britannica.com/biography/Yitzhak-Rabin)
+- Israel-Hamas War — Encyclopaedia Britannica (https://www.britannica.com/event/Israel-Hamas-War)
+- 2026 Iran war — Encyclopaedia Britannica (https://www.britannica.com/event/2026-Iran-War)
+
+### Análises e pontos de vista
+- Hold the applause: How Europeans should approach Eisenkot's government in Israel — European Council on Foreign Relations (Beth Oppenheim, 18/12/2026) (https://ecfr.eu/article/hold-the-applause-how-europeans-should-approach-eisenkots-government-in-israel/)
+- Israel: New Prime Minister and Government — Congressional Research Service (implicações para a política dos EUA) (https://www.everycrsreport.com/files/2026-12-15_IN12764_15723d7c5641ad23e9f2945247bf42006b3d26ff.html)
+- Israel Formed a New Government. Who's in It? — Council on Foreign Relations (https://www.cfr.org/articles/israel-formed-a-new-government-whos-in-it)
+
+## Mundo 2 — Cuba: pressão militar e econômica dos Estados Unidos
+
+### Notícias da semana (últimas duas semanas)
+- EUA intensificam preparativos para possíveis ataques contra Cuba — Folha de S.Paulo / The New York Times (https://www1.folha.uol.com.br/mundo/2026/12/eua-intensificam-preparativos-para-possiveis-ataques-contra-cuba.shtml)
+- Is Trump planning to invade Cuba? What we know — Al Jazeera (https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know)
+- Itamaraty emite nota de repúdio a ameaças dos EUA contra Cuba — Folha de S.Paulo (https://www1.folha.uol.com.br/mundo/2026/12/itamaraty-emite-nota-de-repudio-a-ameacas-dos-eua-contra-cuba.shtml)
+- High-level military planning is underway for a potential US operation in Cuba, sources say — CNN (https://www.cnn.com/2026/12/17/politics/cuba-military-planning-potential-us-operation)
+- Shell e Eneva fecham acordos para explorar petróleo e gás na Venezuela (contexto: captura de Maduro em 3/1/2026) — CNN Brasil (https://www.cnnbrasil.com.br/infra/shell-e-eneva-fecham-acordos-para-explorar-petroleo-e-gas-na-venezuela/)
+
+### Contexto histórico
+- Cuba — Encyclopaedia Britannica (https://www.britannica.com/place/Cuba/The-Castro-regime)
+- Bay of Pigs invasion — Encyclopaedia Britannica (https://www.britannica.com/event/Bay-of-Pigs-invasion)
+- Cuban missile crisis — Encyclopaedia Britannica (https://www.britannica.com/event/Cuban-missile-crisis)
+- Monroe Doctrine, 1823 — Office of the Historian, U.S. Department of State (https://history.state.gov/milestones/1801-1829/monroe)
+
+### Análises e pontos de vista
+- How far will Trump push Cuba? — Chatham House (Christopher Sabatini) (https://www.chathamhouse.org/2026/02/how-far-will-trump-push-cuba)
+- How Cuba could fall to Trump, and what happens next? — Newsweek (avaliações do CSIS, Brookings e especialistas) (https://www.newsweek.com/how-cuba-could-fall-to-trump-and-what-happens-next-12857309)
+- Nota do Itamaraty de repúdio (posição oficial do Brasil) — via Folha de S.Paulo (https://www1.folha.uol.com.br/mundo/2026/12/itamaraty-emite-nota-de-repudio-a-ameacas-dos-eua-contra-cuba.shtml)
+
+## Brasil — Relação com os Estados Unidos: embaixadores, G20 e a chegada de Audo Faleiro
+
+### Notícias da semana (últimas duas semanas)
+- Brasil aceita embaixador dos EUA e países fecham acordo — Agência Brasil (https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo)
+- Brasil e EUA chegam a acordo sobre embaixadores e dão fim a 'guerra fria diplomática' — BBC News Brasil (https://www.bbc.com/portuguese/articles/c6r775j8v8y0o)
+- Brasil e EUA encerram impasse diplomático e retomam diálogo sobre tarifas comerciais — Gazeta Mercantil (https://gazetamercantil.com/brasil-eua-encerram-impasse-diplomatico-tarifas-comerciais)
+- Brasil não assina documento final do G20 divulgado pela Casa Branca — Agência Brasil (https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca)
+- Lula faz balanço após cúpula do G20 nos EUA — CNN Brasil (https://www.cnnbrasil.com.br/internacional/lula-faz-balanco-apos-cupula-do-g20-nos-eua/)
+- Futuro ministro aposta em política externa 'ativa e altiva' — Folha de S.Paulo (Patrícia Campos Mello) (https://www1.folha.uol.com.br/mundo/2026/12/futuro-ministro-aposta-em-politica-externa-ativa-e-altiva-com-reformas-no-itamaraty-e-soberania-no-cenario-global.shtml)
+- Lula anuncia Audo Faleiro no Itamaraty — CNN Brasil (https://www.cnnbrasil.com.br/politica/lula-confirma-permanencia-de-esther-dweck-margareth-menezes-e-luiz-marinho-no-4o-mandato-e-anuncia-audo-faleiro-no-itamaraty/)
+
+### Contexto histórico
+- Veja cronologia dos 200 anos das relações diplomáticas entre Brasil e EUA — Folha de S.Paulo (https://www1.folha.uol.com.br/mundo/2024/05/veja-cronologia-dos-200-anos-das-relacoes-diplomaticas-entre-brasil-e-eua.shtml)
+- Barão do Rio Branco — Atlas Histórico do Brasil, FGV (https://atlas.fgv.br/verbetes/barao-do-rio-branco)
+- Constituição Federal de 1988, artigo 4º — Planalto (https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm)
+- Celso Amorim: 'política externa ativa e altiva' — Sintufrj (https://sintufrj.org.br/2024/04/celso-amorim-abre-semestre-letivo-da-ufrj/)
+
+### Análises e pontos de vista
+- Futuro ministro aposta em política externa 'ativa e altiva' — Folha de S.Paulo (perfil e prioridades de Faleiro; visão de diplomatas) (https://www1.folha.uol.com.br/mundo/2026/12/futuro-ministro-aposta-em-politica-externa-ativa-e-altiva-com-reformas-no-itamaraty-e-soberania-no-cenario-global.shtml)
+- Posição do Itamaraty sobre a Declaração de Doral — via Agência Brasil (https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca)
+- Declarações de Daniel Perez em audiência no Senado americano — via BBC News Brasil (https://www.bbc.com/portuguese/articles/c6r775j8v8y0o)
+
+## Radar — Ucrânia, Ormuz e Estados Unidos–China
+
+### Notícias da semana (últimas duas semanas)
+- Cessar-fogo entre Ucrânia e Rússia começa e Trump diz: 'Espero que honrem' — g1 (https://g1.globo.com/mundo/noticia/2026/12/23/cessar-fogo-ucrania-russia-comeca-trump.ghtml)
+- Two-day Christmas ceasefire between Ukraine and Russia begins — BBC News (https://www.bbc.co.uk/news/articles/c9m228j70d4go)
+- Irão aumenta número de ataques na zona do estreito de Ormuz — Público (https://www.publico.pt/2026/12/22/mundo/noticia/irao-aumenta-numero-ataques-zona-estreito-ormuz-2199227)
+- EUA e China prorrogam trégua tarifária até julho de 2027 — Estadão (https://www.estadao.com.br/internacional/eua-e-china-prorrogam-tregua-tarifaria-ate-julho-de-2027-npr/)
+
+### Contexto histórico
+- 2026 Iran war — Encyclopaedia Britannica (memorando de junho de 2026 e disputa sobre Ormuz) (https://www.britannica.com/event/2026-Iran-War)
+
+### Análises e pontos de vista
+- Congress Passes New AI Chip Export Controls: Five Key Takeaways — Sidley Austin (https://www.sidley.com/en/insights/newsupdates/2026/12/congress-passes-new-ai-chip-export-controls-five-key-takeaways)
+- Análises de Christian Emery (UCL), Homayoun Falakshahi (Kpler) e Ali Vaez (International Crisis Group) sobre Ormuz — via Público/BBC (https://www.publico.pt/2026/12/22/mundo/noticia/irao-aumenta-numero-ataques-zona-estreito-ormuz-2199227)</description>
+      <content:encoded>&lt;p&gt;Onko Chishin: edição semanal de domingo, de cerca de 45 minutos, com as principais notícias geopolíticas da semana no Brasil e no mundo e um mergulho no contexto histórico por trás de cada tema.&lt;/p&gt;
+&lt;p&gt;Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.&lt;/p&gt;
+&lt;p&gt;Episódio de estreia do Onko Chishin (温故知新, &amp;quot;estudar o passado para compreender o novo&amp;quot;), cobrindo as duas últimas semanas (10 a 24 de dezembro de 2026) da geopolítica do Brasil e do mundo. Em Israel, a posse de Gadi Eisenkot encerra a era Netanyahu com um governo de minoria, e o episódio volta a 1948, à Guerra dos Seis Dias, aos Acordos de Oslo e ao assassinato de Rabin para discutir, com o ECFR e o Serviço de Pesquisa do Congresso americano, quanto muda de fato. Em Cuba, a pressão militar e econômica dos Estados Unidos é lida a partir da Doutrina Monroe, da revolução de 1959, da Baía dos Porcos e da crise dos mísseis, com pontos de vista da Chatham House, do CSIS, da Brookings e a nota de repúdio do Itamaraty. No Brasil, o acordo sobre embaixadores com Washington é colocado ao lado da recusa em assinar a Declaração de Doral no G20 e da história de duzentos anos da relação bilateral, de Rio Branco à &amp;quot;política externa ativa e altiva&amp;quot;. No radar: a trégua de Natal entre Rússia e Ucrânia, os ataques no Estreito de Ormuz e a prorrogação da trégua tarifária entre Estados Unidos e China.&lt;/p&gt;
+&lt;p&gt;## Mundo 1 — Israel: Eisenkot assume e a era Netanyahu termina&lt;/p&gt;
+&lt;p&gt;### Notícias da semana (últimas duas semanas)&lt;br/&gt;
+- &lt;a href="https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"&gt;Gadi Eisenkot sworn in as Israel&amp;#x27;s 15th prime minister, ousting Netanyahu — The Times of Israel&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.everycrsreport.com/files/2026-12-15_IN12764_15723d7c5641ad23e9f2945247bf42006b3d26ff.html"&gt;Israel: New Prime Minister and Government (IN12764, 15/12/2026) — Congressional Research Service&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.cfr.org/articles/israel-formed-a-new-government-whos-in-it"&gt;Israel Formed a New Government. Who&amp;#x27;s in It? — Council on Foreign Relations&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured"&gt;Gadi Eisenkot condena violência em protestos pró-Netanyahu em Israel — The Guardian&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://elpais.com/internacional/2026-12-19/netanyahu-promete-manifestaciones-hasta-tumbar-el-gobierno-de-eisenkot-nuestra-existencia-esta-en-peligro.html"&gt;Netanyahu promete manifestaciones hasta tumbar el Gobierno de Eisenkot — El País&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.jta.org/2026/12/22/israel/trump-to-welcome-eisenkot-to-mar-a-lago"&gt;Trump praises Eisenkot after their talks on Syria, Saudis, Iran; confirms plan to end U.S. aid — Jewish Telegraphic Agency&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.reuters.com/world/middle-east/eus-von-der-leyen-congratulates-new-israeli-pm-eisenkot-says-ready-reset-ties-2026-12-13/"&gt;EU&amp;#x27;s von der Leyen congratulates Israel&amp;#x27;s Eisenkot, says Europe ready to reset ties — Reuters&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;### Contexto histórico&lt;br/&gt;
+- &lt;a href="https://www.britannica.com/place/Israel"&gt;Israel — Encyclopaedia Britannica&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://history.state.gov/milestones/1993-2000/oslo"&gt;The Oslo Accords and the Arab-Israeli Peace Process — Office of the Historian, U.S. Department of State&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.britannica.com/biography/Yitzhak-Rabin"&gt;Yitzhak Rabin — Encyclopaedia Britannica&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.britannica.com/event/Israel-Hamas-War"&gt;Israel-Hamas War — Encyclopaedia Britannica&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.britannica.com/event/2026-Iran-War"&gt;2026 Iran war — Encyclopaedia Britannica&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;### Análises e pontos de vista&lt;br/&gt;
+- &lt;a href="https://ecfr.eu/article/hold-the-applause-how-europeans-should-approach-eisenkots-government-in-israel/"&gt;Hold the applause: How Europeans should approach Eisenkot&amp;#x27;s government in Israel — European Council on Foreign Relations (Beth Oppenheim, 18/12/2026)&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.everycrsreport.com/files/2026-12-15_IN12764_15723d7c5641ad23e9f2945247bf42006b3d26ff.html"&gt;Israel: New Prime Minister and Government — Congressional Research Service (implicações para a política dos EUA)&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.cfr.org/articles/israel-formed-a-new-government-whos-in-it"&gt;Israel Formed a New Government. Who&amp;#x27;s in It? — Council on Foreign Relations&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;## Mundo 2 — Cuba: pressão militar e econômica dos Estados Unidos&lt;/p&gt;
+&lt;p&gt;### Notícias da semana (últimas duas semanas)&lt;br/&gt;
+- &lt;a href="https://www1.folha.uol.com.br/mundo/2026/12/eua-intensificam-preparativos-para-possiveis-ataques-contra-cuba.shtml"&gt;EUA intensificam preparativos para possíveis ataques contra Cuba — Folha de S.Paulo / The New York Times&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know"&gt;Is Trump planning to invade Cuba? What we know — Al Jazeera&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www1.folha.uol.com.br/mundo/2026/12/itamaraty-emite-nota-de-repudio-a-ameacas-dos-eua-contra-cuba.shtml"&gt;Itamaraty emite nota de repúdio a ameaças dos EUA contra Cuba — Folha de S.Paulo&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.cnn.com/2026/12/17/politics/cuba-military-planning-potential-us-operation"&gt;High-level military planning is underway for a potential US operation in Cuba, sources say — CNN&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.cnnbrasil.com.br/infra/shell-e-eneva-fecham-acordos-para-explorar-petroleo-e-gas-na-venezuela/"&gt;Shell e Eneva fecham acordos para explorar petróleo e gás na Venezuela (contexto: captura de Maduro em 3/1/2026) — CNN Brasil&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;### Contexto histórico&lt;br/&gt;
+- &lt;a href="https://www.britannica.com/place/Cuba/The-Castro-regime"&gt;Cuba — Encyclopaedia Britannica&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.britannica.com/event/Bay-of-Pigs-invasion"&gt;Bay of Pigs invasion — Encyclopaedia Britannica&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.britannica.com/event/Cuban-missile-crisis"&gt;Cuban missile crisis — Encyclopaedia Britannica&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://history.state.gov/milestones/1801-1829/monroe"&gt;Monroe Doctrine, 1823 — Office of the Historian, U.S. Department of State&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;### Análises e pontos de vista&lt;br/&gt;
+- &lt;a href="https://www.chathamhouse.org/2026/02/how-far-will-trump-push-cuba"&gt;How far will Trump push Cuba? — Chatham House (Christopher Sabatini)&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.newsweek.com/how-cuba-could-fall-to-trump-and-what-happens-next-12857309"&gt;How Cuba could fall to Trump, and what happens next? — Newsweek (avaliações do CSIS, Brookings e especialistas)&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www1.folha.uol.com.br/mundo/2026/12/itamaraty-emite-nota-de-repudio-a-ameacas-dos-eua-contra-cuba.shtml"&gt;Nota do Itamaraty de repúdio (posição oficial do Brasil) — via Folha de S.Paulo&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;## Brasil — Relação com os Estados Unidos: embaixadores, G20 e a chegada de Audo Faleiro&lt;/p&gt;
+&lt;p&gt;### Notícias da semana (últimas duas semanas)&lt;br/&gt;
+- &lt;a href="https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo"&gt;Brasil aceita embaixador dos EUA e países fecham acordo — Agência Brasil&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.bbc.com/portuguese/articles/c6r775j8v8y0o"&gt;Brasil e EUA chegam a acordo sobre embaixadores e dão fim a &amp;#x27;guerra fria diplomática&amp;#x27; — BBC News Brasil&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://gazetamercantil.com/brasil-eua-encerram-impasse-diplomatico-tarifas-comerciais"&gt;Brasil e EUA encerram impasse diplomático e retomam diálogo sobre tarifas comerciais — Gazeta Mercantil&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca"&gt;Brasil não assina documento final do G20 divulgado pela Casa Branca — Agência Brasil&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.cnnbrasil.com.br/internacional/lula-faz-balanco-apos-cupula-do-g20-nos-eua/"&gt;Lula faz balanço após cúpula do G20 nos EUA — CNN Brasil&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www1.folha.uol.com.br/mundo/2026/12/futuro-ministro-aposta-em-politica-externa-ativa-e-altiva-com-reformas-no-itamaraty-e-soberania-no-cenario-global.shtml"&gt;Futuro ministro aposta em política externa &amp;#x27;ativa e altiva&amp;#x27; — Folha de S.Paulo (Patrícia Campos Mello)&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.cnnbrasil.com.br/politica/lula-confirma-permanencia-de-esther-dweck-margareth-menezes-e-luiz-marinho-no-4o-mandato-e-anuncia-audo-faleiro-no-itamaraty/"&gt;Lula anuncia Audo Faleiro no Itamaraty — CNN Brasil&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;### Contexto histórico&lt;br/&gt;
+- &lt;a href="https://www1.folha.uol.com.br/mundo/2024/05/veja-cronologia-dos-200-anos-das-relacoes-diplomaticas-entre-brasil-e-eua.shtml"&gt;Veja cronologia dos 200 anos das relações diplomáticas entre Brasil e EUA — Folha de S.Paulo&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://atlas.fgv.br/verbetes/barao-do-rio-branco"&gt;Barão do Rio Branco — Atlas Histórico do Brasil, FGV&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"&gt;Constituição Federal de 1988, artigo 4º — Planalto&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://sintufrj.org.br/2024/04/celso-amorim-abre-semestre-letivo-da-ufrj/"&gt;Celso Amorim: &amp;#x27;política externa ativa e altiva&amp;#x27; — Sintufrj&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;### Análises e pontos de vista&lt;br/&gt;
+- &lt;a href="https://www1.folha.uol.com.br/mundo/2026/12/futuro-ministro-aposta-em-politica-externa-ativa-e-altiva-com-reformas-no-itamaraty-e-soberania-no-cenario-global.shtml"&gt;Futuro ministro aposta em política externa &amp;#x27;ativa e altiva&amp;#x27; — Folha de S.Paulo (perfil e prioridades de Faleiro; visão de diplomatas)&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca"&gt;Posição do Itamaraty sobre a Declaração de Doral — via Agência Brasil&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.bbc.com/portuguese/articles/c6r775j8v8y0o"&gt;Declarações de Daniel Perez em audiência no Senado americano — via BBC News Brasil&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;## Radar — Ucrânia, Ormuz e Estados Unidos–China&lt;/p&gt;
+&lt;p&gt;### Notícias da semana (últimas duas semanas)&lt;br/&gt;
+- &lt;a href="https://g1.globo.com/mundo/noticia/2026/12/23/cessar-fogo-ucrania-russia-comeca-trump.ghtml"&gt;Cessar-fogo entre Ucrânia e Rússia começa e Trump diz: &amp;#x27;Espero que honrem&amp;#x27; — g1&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.bbc.co.uk/news/articles/c9m228j70d4go"&gt;Two-day Christmas ceasefire between Ukraine and Russia begins — BBC News&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.publico.pt/2026/12/22/mundo/noticia/irao-aumenta-numero-ataques-zona-estreito-ormuz-2199227"&gt;Irão aumenta número de ataques na zona do estreito de Ormuz — Público&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.estadao.com.br/internacional/eua-e-china-prorrogam-tregua-tarifaria-ate-julho-de-2027-npr/"&gt;EUA e China prorrogam trégua tarifária até julho de 2027 — Estadão&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;### Contexto histórico&lt;br/&gt;
+- &lt;a href="https://www.britannica.com/event/2026-Iran-War"&gt;2026 Iran war — Encyclopaedia Britannica (memorando de junho de 2026 e disputa sobre Ormuz)&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;### Análises e pontos de vista&lt;br/&gt;
+- &lt;a href="https://www.sidley.com/en/insights/newsupdates/2026/12/congress-passes-new-ai-chip-export-controls-five-key-takeaways"&gt;Congress Passes New AI Chip Export Controls: Five Key Takeaways — Sidley Austin&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.publico.pt/2026/12/22/mundo/noticia/irao-aumenta-numero-ataques-zona-estreito-ormuz-2199227"&gt;Análises de Christian Emery (UCL), Homayoun Falakshahi (Kpler) e Ali Vaez (International Crisis Group) sobre Ormuz — via Público/BBC&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://github.com/catu46/onko-chishin/releases/download/ep-2026-12-24/onko-chishin-2026-12-24.mp3" length="61560415" type="audio/mpeg" />
+      <itunes:title>Onko Chishin — quinta-feira, 24 de dezembro de 2026</itunes:title>
+      <itunes:author>Artur Ururahy</itunes:author>
+      <itunes:summary>Onko Chishin: edição semanal de domingo, de cerca de 45 minutos, com as principais notícias geopolíticas da semana no Brasil e no mundo e um mergulho no contexto histórico por trás de cada tema.
+
+Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+Episódio de estreia do Onko Chishin (温故知新, "estudar o passado para compreender o novo"), cobrindo as duas últimas semanas (10 a 24 de dezembro de 2026) da geopolítica do Brasil e do mundo. Em Israel, a posse de Gadi Eisenkot encerra a era Netanyahu com um governo de minoria, e o episódio volta a 1948, à Guerra dos Seis Dias, aos Acordos de Oslo e ao assassinato de Rabin para discutir, com o ECFR e o Serviço de Pesquisa do Congresso americano, quanto muda de fato. Em Cuba, a pressão militar e econômica dos Estados Unidos é lida a partir da Doutrina Monroe, da revolução de 1959, da Baía dos Porcos e da crise dos mísseis, com pontos de vista da Chatham House, do CSIS, da Brookings e a nota de repúdio do Itamaraty. No Brasil, o acordo sobre embaixadores com Washington é colocado ao lado da recusa em assinar a Declaração de Doral no G20 e da história de duzentos anos da relação bilateral, de Rio Branco à "política externa ativa e altiva". No radar: a trégua de Natal entre Rússia e Ucrânia, os ataques no Estreito de Ormuz e a prorrogação da trégua tarifária entre Estados Unidos e China.
+
+## Mundo 1 — Israel: Eisenkot assume e a era Netanyahu termina
+
+### Notícias da semana (últimas duas semanas)
+- Gadi Eisenkot sworn in as Israel's 15th prime minister, ousting Netanyahu — The Times of Israel (https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/)
+- Israel: New Prime Minister and Government (IN12764, 15/12/2026) — Congressional Research Service (https://www.everycrsreport.com/files/2026-12-15_IN12764_15723d7c5641ad23e9f2945247bf42006b3d26ff.html)
+- Israel Formed a New Government. Who's in It? — Council on Foreign Relations (https://www.cfr.org/articles/israel-formed-a-new-government-whos-in-it)
+- Gadi Eisenkot condena violência em protestos pró-Netanyahu em Israel — The Guardian (https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured)
+- Netanyahu promete manifestaciones hasta tumbar el Gobierno de Eisenkot — El País (https://elpais.com/internacional/2026-12-19/netanyahu-promete-manifestaciones-hasta-tumbar-el-gobierno-de-eisenkot-nuestra-existencia-esta-en-peligro.html)
+- Trump praises Eisenkot after their talks on Syria, Saudis, Iran; confirms plan to end U.S. aid — Jewish Telegraphic Agency (https://www.jta.org/2026/12/22/israel/trump-to-welcome-eisenkot-to-mar-a-lago)
+- EU's von der Leyen congratulates Israel's Eisenkot, says Europe ready to reset ties — Reuters (https://www.reuters.com/world/middle-east/eus-von-der-leyen-congratulates-new-israeli-pm-eisenkot-says-ready-reset-ties-2026-12-13/)
+
+### Contexto histórico
+- Israel — Encyclopaedia Britannica (https://www.britannica.com/place/Israel)
+- The Oslo Accords and the Arab-Israeli Peace Process — Office of the Historian, U.S. Department of State (https://history.state.gov/milestones/1993-2000/oslo)
+- Yitzhak Rabin — Encyclopaedia Britannica (https://www.britannica.com/biography/Yitzhak-Rabin)
+- Israel-Hamas War — Encyclopaedia Britannica (https://www.britannica.com/event/Israel-Hamas-War)
+- 2026 Iran war — Encyclopaedia Britannica (https://www.britannica.com/event/2026-Iran-War)
+
+### Análises e pontos de vista
+- Hold the applause: How Europeans should approach Eisenkot's government in Israel — European Council on Foreign Relations (Beth Oppenheim, 18/12/2026) (https://ecfr.eu/article/hold-the-applause-how-europeans-should-approach-eisenkots-government-in-israel/)
+- Israel: New Prime Minister and Government — Congressional Research Service (implicações para a política dos EUA) (https://www.everycrsreport.com/files/2026-12-15_IN12764_15723d7c5641ad23e9f2945247bf42006b3d26ff.html)
+- Israel Formed a New Government. Who's in It? — Council on Foreign Relations (https://www.cfr.org/articles/israel-formed-a-new-government-whos-in-it)
+
+## Mundo 2 — Cuba: pressão militar e econômica dos Estados Unidos
+
+### Notícias da semana (últimas duas semanas)
+- EUA intensificam preparativos para possíveis ataques contra Cuba — Folha de S.Paulo / The New York Times (https://www1.folha.uol.com.br/mundo/2026/12/eua-intensificam-preparativos-para-possiveis-ataques-contra-cuba.shtml)
+- Is Trump planning to invade Cuba? What we know — Al Jazeera (https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know)
+- Itamaraty emite nota de repúdio a ameaças dos EUA contra Cuba — Folha de S.Paulo (https://www1.folha.uol.com.br/mundo/2026/12/itamaraty-emite-nota-de-repudio-a-ameacas-dos-eua-contra-cuba.shtml)
+- High-level military planning is underway for a potential US operation in Cuba, sources say — CNN (https://www.cnn.com/2026/12/17/politics/cuba-military-planning-potential-us-operation)
+- Shell e Eneva fecham acordos para explorar petróleo e gás na Venezuela (contexto: captura de Maduro em 3/1/2026) — CNN Brasil (https://www.cnnbrasil.com.br/infra/shell-e-eneva-fecham-acordos-para-explorar-petroleo-e-gas-na-venezuela/)
+
+### Contexto histórico
+- Cuba — Encyclopaedia Britannica (https://www.britannica.com/place/Cuba/The-Castro-regime)
+- Bay of Pigs invasion — Encyclopaedia Britannica (https://www.britannica.com/event/Bay-of-Pigs-invasion)
+- Cuban missile crisis — Encyclopaedia Britannica (https://www.britannica.com/event/Cuban-missile-crisis)
+- Monroe Doctrine, 1823 — Office of the Historian, U.S. Department of State (https://history.state.gov/milestones/1801-1829/monroe)
+
+### Análises e pontos de vista
+- How far will Trump push Cuba? — Chatham House (Christopher Sabatini) (https://www.chathamhouse.org/2026/02/how-far-will-trump-push-cuba)
+- How Cuba could fall to Trump, and what happens next? — Newsweek (avaliações do CSIS, Brookings e especialistas) (https://www.newsweek.com/how-cuba-could-fall-to-trump-and-what-happens-next-12857309)
+- Nota do Itamaraty de repúdio (posição oficial do Brasil) — via Folha de S.Paulo (https://www1.folha.uol.com.br/mundo/2026/12/itamaraty-emite-nota-de-repudio-a-ameacas-dos-eua-contra-cuba.shtml)
+
+## Brasil — Relação com os Estados Unidos: embaixadores, G20 e a chegada de Audo Faleiro
+
+### Notícias da semana (últimas duas semanas)
+- Brasil aceita embaixador dos EUA e países fecham acordo — Agência Brasil (https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo)
+- Brasil e EUA chegam a acordo sobre embaixadores e dão fim a 'guerra fria diplomática' — BBC News Brasil (https://www.bbc.com/portuguese/articles/c6r775j8v8y0o)
+- Brasil e EUA encerram impasse diplomático e retomam diálogo sobre tarifas comerciais — Gazeta Mercantil (https://gazetamercantil.com/brasil-eua-encerram-impasse-diplomatico-tarifas-comerciais)
+- Brasil não assina documento final do G20 divulgado pela Casa Branca — Agência Brasil (https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca)
+- Lula faz balanço após cúpula do G20 nos EUA — CNN Brasil (https://www.cnnbrasil.com.br/internacional/lula-faz-balanco-apos-cupula-do-g20-nos-eua/)
+- Futuro ministro aposta em política externa 'ativa e altiva' — Folha de S.Paulo (Patrícia Campos Mello) (https://www1.folha.uol.com.br/mundo/2026/12/futuro-ministro-aposta-em-politica-externa-ativa-e-altiva-com-reformas-no-itamaraty-e-soberania-no-cenario-global.shtml)
+- Lula anuncia Audo Faleiro no Itamaraty — CNN Brasil (https://www.cnnbrasil.com.br/politica/lula-confirma-permanencia-de-esther-dweck-margareth-menezes-e-luiz-marinho-no-4o-mandato-e-anuncia-audo-faleiro-no-itamaraty/)
+
+### Contexto histórico
+- Veja cronologia dos 200 anos das relações diplomáticas entre Brasil e EUA — Folha de S.Paulo (https://www1.folha.uol.com.br/mundo/2024/05/veja-cronologia-dos-200-anos-das-relacoes-diplomaticas-entre-brasil-e-eua.shtml)
+- Barão do Rio Branco — Atlas Histórico do Brasil, FGV (https://atlas.fgv.br/verbetes/barao-do-rio-branco)
+- Constituição Federal de 1988, artigo 4º — Planalto (https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm)
+- Celso Amorim: 'política externa ativa e altiva' — Sintufrj (https://sintufrj.org.br/2024/04/celso-amorim-abre-semestre-letivo-da-ufrj/)
+
+### Análises e pontos de vista
+- Futuro ministro aposta em política externa 'ativa e altiva' — Folha de S.Paulo (perfil e prioridades de Faleiro; visão de diplomatas) (https://www1.folha.uol.com.br/mundo/2026/12/futuro-ministro-aposta-em-politica-externa-ativa-e-altiva-com-reformas-no-itamaraty-e-soberania-no-cenario-global.shtml)
+- Posição do Itamaraty sobre a Declaração de Doral — via Agência Brasil (https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca)
+- Declarações de Daniel Perez em audiência no Senado americano — via BBC News Brasil (https://www.bbc.com/portuguese/articles/c6r775j8v8y0o)
+
+## Radar — Ucrânia, Ormuz e Estados Unidos–China
+
+### Notícias da semana (últimas duas semanas)
+- Cessar-fogo entre Ucrânia e Rússia começa e Trump diz: 'Espero que honrem' — g1 (https://g1.globo.com/mundo/noticia/2026/12/23/cessar-fogo-ucrania-russia-comeca-trump.ghtml)
+- Two-day Christmas ceasefire between Ukraine and Russia begins — BBC News (https://www.bbc.co.uk/news/articles/c9m228j70d4go)
+- Irão aumenta número de ataques na zona do estreito de Ormuz — Público (https://www.publico.pt/2026/12/22/mundo/noticia/irao-aumenta-numero-ataques-zona-estreito-ormuz-2199227)
+- EUA e China prorrogam trégua tarifária até julho de 2027 — Estadão (https://www.estadao.com.br/internacional/eua-e-china-prorrogam-tregua-tarifaria-ate-julho-de-2027-npr/)
+
+### Contexto histórico
+- 2026 Iran war — Encyclopaedia Britannica (memorando de junho de 2026 e disputa sobre Ormuz) (https://www.britannica.com/event/2026-Iran-War)
+
+### Análises e pontos de vista
+- Congress Passes New AI Chip Export Controls: Five Key Takeaways — Sidley Austin (https://www.sidley.com/en/insights/newsupdates/2026/12/congress-passes-new-ai-chip-export-controls-five-key-takeaways)
+- Análises de Christian Emery (UCL), Homayoun Falakshahi (Kpler) e Ali Vaez (International Crisis Group) sobre Ormuz — via Público/BBC (https://www.publico.pt/2026/12/22/mundo/noticia/irao-aumenta-numero-ataques-zona-estreito-ormuz-2199227)</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>42:45</itunes:duration>
+      <itunes:image href="https://catu46.github.io/onko-chishin/cover.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
