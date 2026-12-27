@@ -7,7 +7,7 @@
     <copyright>© 2026 Artur Ururahy</copyright>
     <description>Onko Chishin (温故知新, expressão japonesa que significa 'estudar o passado para compreender o novo'). Podcast semanal em português, todo domingo de manhã, com cerca de 45 minutos: as principais notícias geopolíticas da semana no Brasil e no mundo, explicadas a partir do contexto e das nuances históricas por trás de cada tema — raízes de décadas, séculos ou milênios por trás de conflitos, alianças, crises e movimentos políticos. Em formato de conversa entre dois apresentadores.</description>
     <atom:link href="https://catu46.github.io/onko-chishin/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 11:51:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 07:58:35 +0000</lastBuildDate>
     <itunes:author>Artur Ururahy</itunes:author>
     <itunes:summary>Onko Chishin (温故知新, expressão japonesa que significa 'estudar o passado para compreender o novo'). Podcast semanal em português, todo domingo de manhã, com cerca de 45 minutos: as principais notícias geopolíticas da semana no Brasil e no mundo, explicadas a partir do contexto e das nuances históricas por trás de cada tema — raízes de décadas, séculos ou milênios por trás de conflitos, alianças, crises e movimentos políticos. Em formato de conversa entre dois apresentadores.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -26,6 +26,206 @@
       <itunes:category text="Politics" />
     </itunes:category>
     <itunes:category text="History" />
+    <item>
+      <title>Onko Chishin — domingo, 27 de dezembro de 2026</title>
+      <link>https://catu46.github.io/onko-chishin/</link>
+      <guid isPermaLink="false">tag:catu46.github.io,2026-12-27:onko-chishin/ep-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Onko Chishin: edição semanal de domingo, de cerca de 45 minutos, com as principais notícias geopolíticas da semana no Brasil e no mundo e um mergulho no contexto histórico por trás de cada tema.
+
+Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+Estreia da edição de domingo do Onko Chishin (温故知新, "estudar o passado para compreender o novo"), cobrindo os principais desdobramentos geopolíticos do Brasil e do mundo na semana de 21 a 27 de dezembro de 2026. Na Europa Oriental, a primeira trégua de Natal entre Rússia e Ucrânia termina com mísseis sobre Kiev, e o episódio volta à Trégua de Natal de 1914, à Rus de Kiev, ao Acordo de Pereyaslav (1654), ao Holodomor (1932–1933) e ao Memorando de Budapeste (1994), contrastando leituras do The National Interest, Carnegie Endowment, ISW, líderes europeus e do Kremlin. No eixo Estados Unidos–China, a aprovação do Export Controls Modernization Act (S.6088) e a promessa de retaliação de Pequim são ligadas ao telegrama americano de 1949 à Holanda às vésperas do CoCom, às Guerras do Ópio, às Quatro Modernizações, à entrada chinesa na OMC (2001) e ao escândalo Nvidia/Megaspeed, com análises de CFR, Brookings/Foreign Policy e CSIS. No Brasil, o anúncio de retorno de Lula a Davos após 20 anos e a defesa do Mercosul por Geraldo Alckmin em meio às negociações com Canadá e México são lidos à luz do Barão do Rio Branco, da Política Externa Independente, do Pragmatismo Responsável, do Tratado de Assunção (1991) e do Protocolo de Ouro Preto (1994).
+
+## Mundo 1 — Rússia e Ucrânia: primeira trégua de Natal e raízes históricas
+
+### Notícias da semana
+- Russian missile attack kills one in Ukraine after Christmas truce ends — Al Jazeera (26/12/2026) (https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor)
+- Russia says ceasefire holding as both sides report thousands of violations — Al Jazeera (25/12/2026) (https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations)
+- Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it — BBC News (25/12/2026) (https://www.bbc.co.uk/news/articles/c6eww2r589vzo)
+- US-brokered holiday truce begins in Ukraine and Russia — CBS News (https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/)
+
+### Contexto histórico
+- Christmas Truce (1914) — Encyclopaedia Britannica (https://www.britannica.com/event/The-Christmas-Truce)
+- Kyiv: History (Rus de Kiev, 882–1686) — Encyclopaedia Britannica (https://www.britannica.com/place/Kyiv/History)
+- Pereyaslav Agreement (1654) — Encyclopaedia Britannica (https://www.britannica.com/event/Pereyaslav-Agreement)
+- Holodomor (1932–1933) — Encyclopaedia Britannica (https://www.britannica.com/event/Holodomor)
+- Ukraine: Independent Ukraine (referendo de 1991 e arsenal nuclear) — Encyclopaedia Britannica (https://www.britannica.com/place/Ukraine/Independent-Ukraine)
+- UN Treaty Series, Vol. 2866 (Memorando de Budapeste / registro ONU) (https://treaties.un.org/doc/Publication/UNTS/Volume%202866/Part/volume-2866-I-50069.pdf)
+
+### Análises e pontos de vista
+- Russia’s Holiday Truces Are Not Steps Toward Ukraine Peace — Andreas Umland, The National Interest (25/12/2026) (https://nationalinterest.org/feature/russia-holiday-truce-are-not-steps-toward-ukraine-peace)
+- How Realistic Is Peace in Ukraine? — Kadri Liik, Carnegie Endowment for International Peace (19/11/2026) (https://carnegieendowment.org/europe/strategic-europe/2026/11/how-realistic-is-peace-in-ukraine)
+- Russian Offensive Campaign Assessment, Dec. 26, 2026 — Institute for the Study of War (ISW) (https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-26-2026/)
+
+## Mundo 2 — Estados Unidos e China: a lei S.6088 de chips de IA e o precedente do CoCom
+
+### Notícias da semana
+- China warns of global economic chaos over US chip law — BBC News (25/12/2026) (https://www.bbc.co.uk/news/articles/c9x22ny8pjpno)
+- S.6088 — Export Controls Modernization Act of 2026 — Congress.gov (https://www.congress.gov/bill/119th-congress/senate-bill/6088/text/cps)
+- Congress just made it a lot harder for Trump to keep his trade truce with China — Ars Technica (22/12/2026) (https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/)
+- Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation — Reuters (24/12/2026) (https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/)
+
+### Contexto histórico
+- Foreign Relations of the United States, 1949, Telegram to the Embassy in the Netherlands (CoCom) — Office of the Historian (https://history.state.gov/historicaldocuments/frus1949v05/d81)
+- Opium Wars (1839–1842 e 1856–1860) — Encyclopaedia Britannica (https://www.britannica.com/topic/Opium-Wars)
+- Four Modernizations — Encyclopaedia Britannica (https://www.britannica.com/topic/Four-Modernizations)
+- 20 years of China’s WTO membership (adesão em 11/12/2001) — OMC (https://www.wto.org/english/news_e/news21_e/acc_10dec21_e.htm)
+- NVIDIA scandal — Encyclopaedia Britannica (atualizado em 21/12/2026) (https://www.britannica.com/event/NVIDIA-scandal)
+
+### Análises e pontos de vista
+- How China Obtained Export-Controlled AI Chips—and How to Stop It — Chris McGuire, Council on Foreign Relations (17/12/2026) (https://www.cfr.org/articles/how-china-obtained-billions-of-dollars-of-export-controlled-ai-chips-and-how-to-stop-it)
+- Is the Juice Worth the Squeeze With Export Controls? — Kyle Chan (Brookings), Foreign Policy (23/12/2026) (https://foreignpolicy.com/2026/12/23/chips-ai-exports-trump-act-semiconductor/)
+- Strategic Compute Controls Can Coexist with U.S.-China AI Cooperation — Chris Gorin, CSIS (18/12/2026) (https://www.csis.org/analysis/strategic-compute-controls-can-coexist-us-china-ai-cooperation)
+
+## Brasil — Entre Davos e o Mercosul: estratégia brasileira em um mundo fragmentado
+
+### Notícias da semana
+- Após 20 anos de fora, Lula diz que viajará ao Fórum Econômico Mundial, em Davos — Valor Econômico (26/12/2026) (https://valor.globo.com/politica/noticia/2026/12/26/aps-20-anos-de-fora-lula-diz-que-viajar-ao-frum-econmico-mundial-em-davos.ghtml)
+- Lula participará do Fórum Econômico Mundial, em Davos, após 20 anos — Estadão (26/12/2026) (https://www.estadao.com.br/politica/lula-participara-do-forum-economico-mundial-em-davos-apos-20-anos/)
+- Alckmin defende fortalecimento do Mercosul em meio a negociações bilaterais entre Brasil, Canadá e México — O Globo (26/12/2026) (https://oglobo.globo.com/economia/noticia/2026/12/26/alckmin-defende-fortalecimento-do-mercosul-em-meio-a-negociacoes-bilaterais-entre-brasil-canada-e-mexico.ghtml)
+- Brazil's Lula to return to Davos after 20 years, push for multilateralism — Reuters (26/12/2026) (https://www.reuters.com/business/davos/brazils-lula-return-davos-after-20-years-push-multilateralism-2026-12-26/)
+
+### Contexto histórico
+- Founding texts (Tratado de Assunção, 1991; Protocolo de Ouro Preto, 1994) — Mercosul (https://www.mercosur.int/en/documents/founding-texts)
+- Protocolo de Ouro Preto — Mercosul (https://www.mercosur.int/documento/protocolo-de-ouro-preto-adicional-ao-tratado-de-assuncao-sobre-a-estrutura-institucional-do-mercosul)
+- Barão do Rio Branco (1902–1912) — Encyclopaedia Britannica (https://www.britannica.com/biography/Jose-Maria-da-Silva-Paranhos-barao-do-Rio-Branco)
+- Política Externa Independente — FGV CPDOC (https://www18.fgv.br/cpdoc/acervo/dicionarios/verbete-tematico/politica-externa-independente)
+- A gestação do pragmatismo responsável (texto de Luiz Felipe Lampreia) — FGV CPDOC (https://www18.fgv.br/CPDOC/acervo/arquivo-pessoal/lfl/textual/texto-do-embaixador-luiz-felipe-lampreia-sobre-a-politica-externa-do-governo-ernesto-geisel-intitulado-a-gestacao-do-pragmatismo-responsavel/)
+- Presidente Lula vai participar de fóruns em Porto Alegre e Davos (2005) — Agência Brasil (https://memoria.ebc.com.br/agenciabrasil/noticia/2005-01-05/presidente-lula-vai-participar-de-foruns-em-porto-alegre-e-davos)
+
+### Análises e pontos de vista
+- O que está por trás da mudança histórica de postura do Brasil em relação ao Mercosul — Diogo Schelp, Veja (19/12/2026) (https://veja.abril.com.br/economia/o-que-esta-por-tras-da-mudanca-historica-de-postura-do-brasil-em-relacao-ao-mercosul/)
+- Declaração Conjunta dos Líderes do Brasil, Canadá e México — Ministério das Relações Exteriores (15/12/2026) (https://www.gov.br/mre/pt-br/canais_atendimento/imprensa/notas-a-imprensa/declaracao-conjunta-dos-lideres-do-brasil-canada-e-mexico)
+- Guerras, tarifas e disputas geopolíticas: o cenário internacional que espera o Brasil em 2027 — Luciana Casemiro / Uriã Fancelli, Blog de Miriam Leitão, O Globo (25/12/2026) (https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/guerras-tarifas-e-disputas-geopoliticas-o-cenario-internacional-que-espera-o-brasil-em-2027.ghtml)</description>
+      <content:encoded>&lt;p&gt;Onko Chishin: edição semanal de domingo, de cerca de 45 minutos, com as principais notícias geopolíticas da semana no Brasil e no mundo e um mergulho no contexto histórico por trás de cada tema.&lt;/p&gt;
+&lt;p&gt;Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.&lt;/p&gt;
+&lt;p&gt;Estreia da edição de domingo do Onko Chishin (温故知新, &amp;quot;estudar o passado para compreender o novo&amp;quot;), cobrindo os principais desdobramentos geopolíticos do Brasil e do mundo na semana de 21 a 27 de dezembro de 2026. Na Europa Oriental, a primeira trégua de Natal entre Rússia e Ucrânia termina com mísseis sobre Kiev, e o episódio volta à Trégua de Natal de 1914, à Rus de Kiev, ao Acordo de Pereyaslav (1654), ao Holodomor (1932–1933) e ao Memorando de Budapeste (1994), contrastando leituras do The National Interest, Carnegie Endowment, ISW, líderes europeus e do Kremlin. No eixo Estados Unidos–China, a aprovação do Export Controls Modernization Act (S.6088) e a promessa de retaliação de Pequim são ligadas ao telegrama americano de 1949 à Holanda às vésperas do CoCom, às Guerras do Ópio, às Quatro Modernizações, à entrada chinesa na OMC (2001) e ao escândalo Nvidia/Megaspeed, com análises de CFR, Brookings/Foreign Policy e CSIS. No Brasil, o anúncio de retorno de Lula a Davos após 20 anos e a defesa do Mercosul por Geraldo Alckmin em meio às negociações com Canadá e México são lidos à luz do Barão do Rio Branco, da Política Externa Independente, do Pragmatismo Responsável, do Tratado de Assunção (1991) e do Protocolo de Ouro Preto (1994).&lt;/p&gt;
+&lt;p&gt;## Mundo 1 — Rússia e Ucrânia: primeira trégua de Natal e raízes históricas&lt;/p&gt;
+&lt;p&gt;### Notícias da semana&lt;br/&gt;
+- &lt;a href="https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"&gt;Russian missile attack kills one in Ukraine after Christmas truce ends — Al Jazeera (26/12/2026)&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"&gt;Russia says ceasefire holding as both sides report thousands of violations — Al Jazeera (25/12/2026)&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.bbc.co.uk/news/articles/c6eww2r589vzo"&gt;Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it — BBC News (25/12/2026)&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"&gt;US-brokered holiday truce begins in Ukraine and Russia — CBS News&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;### Contexto histórico&lt;br/&gt;
+- &lt;a href="https://www.britannica.com/event/The-Christmas-Truce"&gt;Christmas Truce (1914) — Encyclopaedia Britannica&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.britannica.com/place/Kyiv/History"&gt;Kyiv: History (Rus de Kiev, 882–1686) — Encyclopaedia Britannica&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.britannica.com/event/Pereyaslav-Agreement"&gt;Pereyaslav Agreement (1654) — Encyclopaedia Britannica&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.britannica.com/event/Holodomor"&gt;Holodomor (1932–1933) — Encyclopaedia Britannica&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.britannica.com/place/Ukraine/Independent-Ukraine"&gt;Ukraine: Independent Ukraine (referendo de 1991 e arsenal nuclear) — Encyclopaedia Britannica&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://treaties.un.org/doc/Publication/UNTS/Volume%202866/Part/volume-2866-I-50069.pdf"&gt;UN Treaty Series, Vol. 2866 (Memorando de Budapeste / registro ONU)&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;### Análises e pontos de vista&lt;br/&gt;
+- &lt;a href="https://nationalinterest.org/feature/russia-holiday-truce-are-not-steps-toward-ukraine-peace"&gt;Russia’s Holiday Truces Are Not Steps Toward Ukraine Peace — Andreas Umland, The National Interest (25/12/2026)&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://carnegieendowment.org/europe/strategic-europe/2026/11/how-realistic-is-peace-in-ukraine"&gt;How Realistic Is Peace in Ukraine? — Kadri Liik, Carnegie Endowment for International Peace (19/11/2026)&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-26-2026/"&gt;Russian Offensive Campaign Assessment, Dec. 26, 2026 — Institute for the Study of War (ISW)&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;## Mundo 2 — Estados Unidos e China: a lei S.6088 de chips de IA e o precedente do CoCom&lt;/p&gt;
+&lt;p&gt;### Notícias da semana&lt;br/&gt;
+- &lt;a href="https://www.bbc.co.uk/news/articles/c9x22ny8pjpno"&gt;China warns of global economic chaos over US chip law — BBC News (25/12/2026)&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.congress.gov/bill/119th-congress/senate-bill/6088/text/cps"&gt;S.6088 — Export Controls Modernization Act of 2026 — Congress.gov&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/"&gt;Congress just made it a lot harder for Trump to keep his trade truce with China — Ars Technica (22/12/2026)&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"&gt;Trump to sign bill restricting China&amp;#x27;s access to AI chips; Beijing threatens retaliation — Reuters (24/12/2026)&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;### Contexto histórico&lt;br/&gt;
+- &lt;a href="https://history.state.gov/historicaldocuments/frus1949v05/d81"&gt;Foreign Relations of the United States, 1949, Telegram to the Embassy in the Netherlands (CoCom) — Office of the Historian&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.britannica.com/topic/Opium-Wars"&gt;Opium Wars (1839–1842 e 1856–1860) — Encyclopaedia Britannica&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.britannica.com/topic/Four-Modernizations"&gt;Four Modernizations — Encyclopaedia Britannica&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.wto.org/english/news_e/news21_e/acc_10dec21_e.htm"&gt;20 years of China’s WTO membership (adesão em 11/12/2001) — OMC&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.britannica.com/event/NVIDIA-scandal"&gt;NVIDIA scandal — Encyclopaedia Britannica (atualizado em 21/12/2026)&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;### Análises e pontos de vista&lt;br/&gt;
+- &lt;a href="https://www.cfr.org/articles/how-china-obtained-billions-of-dollars-of-export-controlled-ai-chips-and-how-to-stop-it"&gt;How China Obtained Export-Controlled AI Chips—and How to Stop It — Chris McGuire, Council on Foreign Relations (17/12/2026)&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://foreignpolicy.com/2026/12/23/chips-ai-exports-trump-act-semiconductor/"&gt;Is the Juice Worth the Squeeze With Export Controls? — Kyle Chan (Brookings), Foreign Policy (23/12/2026)&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.csis.org/analysis/strategic-compute-controls-can-coexist-us-china-ai-cooperation"&gt;Strategic Compute Controls Can Coexist with U.S.-China AI Cooperation — Chris Gorin, CSIS (18/12/2026)&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;## Brasil — Entre Davos e o Mercosul: estratégia brasileira em um mundo fragmentado&lt;/p&gt;
+&lt;p&gt;### Notícias da semana&lt;br/&gt;
+- &lt;a href="https://valor.globo.com/politica/noticia/2026/12/26/aps-20-anos-de-fora-lula-diz-que-viajar-ao-frum-econmico-mundial-em-davos.ghtml"&gt;Após 20 anos de fora, Lula diz que viajará ao Fórum Econômico Mundial, em Davos — Valor Econômico (26/12/2026)&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.estadao.com.br/politica/lula-participara-do-forum-economico-mundial-em-davos-apos-20-anos/"&gt;Lula participará do Fórum Econômico Mundial, em Davos, após 20 anos — Estadão (26/12/2026)&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://oglobo.globo.com/economia/noticia/2026/12/26/alckmin-defende-fortalecimento-do-mercosul-em-meio-a-negociacoes-bilaterais-entre-brasil-canada-e-mexico.ghtml"&gt;Alckmin defende fortalecimento do Mercosul em meio a negociações bilaterais entre Brasil, Canadá e México — O Globo (26/12/2026)&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.reuters.com/business/davos/brazils-lula-return-davos-after-20-years-push-multilateralism-2026-12-26/"&gt;Brazil&amp;#x27;s Lula to return to Davos after 20 years, push for multilateralism — Reuters (26/12/2026)&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;### Contexto histórico&lt;br/&gt;
+- &lt;a href="https://www.mercosur.int/en/documents/founding-texts"&gt;Founding texts (Tratado de Assunção, 1991; Protocolo de Ouro Preto, 1994) — Mercosul&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.mercosur.int/documento/protocolo-de-ouro-preto-adicional-ao-tratado-de-assuncao-sobre-a-estrutura-institucional-do-mercosul"&gt;Protocolo de Ouro Preto — Mercosul&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.britannica.com/biography/Jose-Maria-da-Silva-Paranhos-barao-do-Rio-Branco"&gt;Barão do Rio Branco (1902–1912) — Encyclopaedia Britannica&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www18.fgv.br/cpdoc/acervo/dicionarios/verbete-tematico/politica-externa-independente"&gt;Política Externa Independente — FGV CPDOC&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www18.fgv.br/CPDOC/acervo/arquivo-pessoal/lfl/textual/texto-do-embaixador-luiz-felipe-lampreia-sobre-a-politica-externa-do-governo-ernesto-geisel-intitulado-a-gestacao-do-pragmatismo-responsavel/"&gt;A gestação do pragmatismo responsável (texto de Luiz Felipe Lampreia) — FGV CPDOC&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://memoria.ebc.com.br/agenciabrasil/noticia/2005-01-05/presidente-lula-vai-participar-de-foruns-em-porto-alegre-e-davos"&gt;Presidente Lula vai participar de fóruns em Porto Alegre e Davos (2005) — Agência Brasil&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;### Análises e pontos de vista&lt;br/&gt;
+- &lt;a href="https://veja.abril.com.br/economia/o-que-esta-por-tras-da-mudanca-historica-de-postura-do-brasil-em-relacao-ao-mercosul/"&gt;O que está por trás da mudança histórica de postura do Brasil em relação ao Mercosul — Diogo Schelp, Veja (19/12/2026)&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://www.gov.br/mre/pt-br/canais_atendimento/imprensa/notas-a-imprensa/declaracao-conjunta-dos-lideres-do-brasil-canada-e-mexico"&gt;Declaração Conjunta dos Líderes do Brasil, Canadá e México — Ministério das Relações Exteriores (15/12/2026)&lt;/a&gt;&lt;br/&gt;
+- &lt;a href="https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/guerras-tarifas-e-disputas-geopoliticas-o-cenario-internacional-que-espera-o-brasil-em-2027.ghtml"&gt;Guerras, tarifas e disputas geopolíticas: o cenário internacional que espera o Brasil em 2027 — Luciana Casemiro / Uriã Fancelli, Blog de Miriam Leitão, O Globo (25/12/2026)&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://github.com/catu46/onko-chishin/releases/download/ep-2026-12-27/onko-chishin-2026-12-27.mp3" length="62875732" type="audio/mpeg" />
+      <itunes:title>Onko Chishin — domingo, 27 de dezembro de 2026</itunes:title>
+      <itunes:author>Artur Ururahy</itunes:author>
+      <itunes:summary>Onko Chishin: edição semanal de domingo, de cerca de 45 minutos, com as principais notícias geopolíticas da semana no Brasil e no mundo e um mergulho no contexto histórico por trás de cada tema.
+
+Edição em formato de conversa, com dois apresentadores, DiMo e Christine (vozes sintéticas geradas com IA). Roteiro e vozes gerados com IA a partir de fontes abertas e newsletters.
+
+Estreia da edição de domingo do Onko Chishin (温故知新, "estudar o passado para compreender o novo"), cobrindo os principais desdobramentos geopolíticos do Brasil e do mundo na semana de 21 a 27 de dezembro de 2026. Na Europa Oriental, a primeira trégua de Natal entre Rússia e Ucrânia termina com mísseis sobre Kiev, e o episódio volta à Trégua de Natal de 1914, à Rus de Kiev, ao Acordo de Pereyaslav (1654), ao Holodomor (1932–1933) e ao Memorando de Budapeste (1994), contrastando leituras do The National Interest, Carnegie Endowment, ISW, líderes europeus e do Kremlin. No eixo Estados Unidos–China, a aprovação do Export Controls Modernization Act (S.6088) e a promessa de retaliação de Pequim são ligadas ao telegrama americano de 1949 à Holanda às vésperas do CoCom, às Guerras do Ópio, às Quatro Modernizações, à entrada chinesa na OMC (2001) e ao escândalo Nvidia/Megaspeed, com análises de CFR, Brookings/Foreign Policy e CSIS. No Brasil, o anúncio de retorno de Lula a Davos após 20 anos e a defesa do Mercosul por Geraldo Alckmin em meio às negociações com Canadá e México são lidos à luz do Barão do Rio Branco, da Política Externa Independente, do Pragmatismo Responsável, do Tratado de Assunção (1991) e do Protocolo de Ouro Preto (1994).
+
+## Mundo 1 — Rússia e Ucrânia: primeira trégua de Natal e raízes históricas
+
+### Notícias da semana
+- Russian missile attack kills one in Ukraine after Christmas truce ends — Al Jazeera (26/12/2026) (https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor)
+- Russia says ceasefire holding as both sides report thousands of violations — Al Jazeera (25/12/2026) (https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations)
+- Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it — BBC News (25/12/2026) (https://www.bbc.co.uk/news/articles/c6eww2r589vzo)
+- US-brokered holiday truce begins in Ukraine and Russia — CBS News (https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/)
+
+### Contexto histórico
+- Christmas Truce (1914) — Encyclopaedia Britannica (https://www.britannica.com/event/The-Christmas-Truce)
+- Kyiv: History (Rus de Kiev, 882–1686) — Encyclopaedia Britannica (https://www.britannica.com/place/Kyiv/History)
+- Pereyaslav Agreement (1654) — Encyclopaedia Britannica (https://www.britannica.com/event/Pereyaslav-Agreement)
+- Holodomor (1932–1933) — Encyclopaedia Britannica (https://www.britannica.com/event/Holodomor)
+- Ukraine: Independent Ukraine (referendo de 1991 e arsenal nuclear) — Encyclopaedia Britannica (https://www.britannica.com/place/Ukraine/Independent-Ukraine)
+- UN Treaty Series, Vol. 2866 (Memorando de Budapeste / registro ONU) (https://treaties.un.org/doc/Publication/UNTS/Volume%202866/Part/volume-2866-I-50069.pdf)
+
+### Análises e pontos de vista
+- Russia’s Holiday Truces Are Not Steps Toward Ukraine Peace — Andreas Umland, The National Interest (25/12/2026) (https://nationalinterest.org/feature/russia-holiday-truce-are-not-steps-toward-ukraine-peace)
+- How Realistic Is Peace in Ukraine? — Kadri Liik, Carnegie Endowment for International Peace (19/11/2026) (https://carnegieendowment.org/europe/strategic-europe/2026/11/how-realistic-is-peace-in-ukraine)
+- Russian Offensive Campaign Assessment, Dec. 26, 2026 — Institute for the Study of War (ISW) (https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-26-2026/)
+
+## Mundo 2 — Estados Unidos e China: a lei S.6088 de chips de IA e o precedente do CoCom
+
+### Notícias da semana
+- China warns of global economic chaos over US chip law — BBC News (25/12/2026) (https://www.bbc.co.uk/news/articles/c9x22ny8pjpno)
+- S.6088 — Export Controls Modernization Act of 2026 — Congress.gov (https://www.congress.gov/bill/119th-congress/senate-bill/6088/text/cps)
+- Congress just made it a lot harder for Trump to keep his trade truce with China — Ars Technica (22/12/2026) (https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/)
+- Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation — Reuters (24/12/2026) (https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/)
+
+### Contexto histórico
+- Foreign Relations of the United States, 1949, Telegram to the Embassy in the Netherlands (CoCom) — Office of the Historian (https://history.state.gov/historicaldocuments/frus1949v05/d81)
+- Opium Wars (1839–1842 e 1856–1860) — Encyclopaedia Britannica (https://www.britannica.com/topic/Opium-Wars)
+- Four Modernizations — Encyclopaedia Britannica (https://www.britannica.com/topic/Four-Modernizations)
+- 20 years of China’s WTO membership (adesão em 11/12/2001) — OMC (https://www.wto.org/english/news_e/news21_e/acc_10dec21_e.htm)
+- NVIDIA scandal — Encyclopaedia Britannica (atualizado em 21/12/2026) (https://www.britannica.com/event/NVIDIA-scandal)
+
+### Análises e pontos de vista
+- How China Obtained Export-Controlled AI Chips—and How to Stop It — Chris McGuire, Council on Foreign Relations (17/12/2026) (https://www.cfr.org/articles/how-china-obtained-billions-of-dollars-of-export-controlled-ai-chips-and-how-to-stop-it)
+- Is the Juice Worth the Squeeze With Export Controls? — Kyle Chan (Brookings), Foreign Policy (23/12/2026) (https://foreignpolicy.com/2026/12/23/chips-ai-exports-trump-act-semiconductor/)
+- Strategic Compute Controls Can Coexist with U.S.-China AI Cooperation — Chris Gorin, CSIS (18/12/2026) (https://www.csis.org/analysis/strategic-compute-controls-can-coexist-us-china-ai-cooperation)
+
+## Brasil — Entre Davos e o Mercosul: estratégia brasileira em um mundo fragmentado
+
+### Notícias da semana
+- Após 20 anos de fora, Lula diz que viajará ao Fórum Econômico Mundial, em Davos — Valor Econômico (26/12/2026) (https://valor.globo.com/politica/noticia/2026/12/26/aps-20-anos-de-fora-lula-diz-que-viajar-ao-frum-econmico-mundial-em-davos.ghtml)
+- Lula participará do Fórum Econômico Mundial, em Davos, após 20 anos — Estadão (26/12/2026) (https://www.estadao.com.br/politica/lula-participara-do-forum-economico-mundial-em-davos-apos-20-anos/)
+- Alckmin defende fortalecimento do Mercosul em meio a negociações bilaterais entre Brasil, Canadá e México — O Globo (26/12/2026) (https://oglobo.globo.com/economia/noticia/2026/12/26/alckmin-defende-fortalecimento-do-mercosul-em-meio-a-negociacoes-bilaterais-entre-brasil-canada-e-mexico.ghtml)
+- Brazil's Lula to return to Davos after 20 years, push for multilateralism — Reuters (26/12/2026) (https://www.reuters.com/business/davos/brazils-lula-return-davos-after-20-years-push-multilateralism-2026-12-26/)
+
+### Contexto histórico
+- Founding texts (Tratado de Assunção, 1991; Protocolo de Ouro Preto, 1994) — Mercosul (https://www.mercosur.int/en/documents/founding-texts)
+- Protocolo de Ouro Preto — Mercosul (https://www.mercosur.int/documento/protocolo-de-ouro-preto-adicional-ao-tratado-de-assuncao-sobre-a-estrutura-institucional-do-mercosul)
+- Barão do Rio Branco (1902–1912) — Encyclopaedia Britannica (https://www.britannica.com/biography/Jose-Maria-da-Silva-Paranhos-barao-do-Rio-Branco)
+- Política Externa Independente — FGV CPDOC (https://www18.fgv.br/cpdoc/acervo/dicionarios/verbete-tematico/politica-externa-independente)
+- A gestação do pragmatismo responsável (texto de Luiz Felipe Lampreia) — FGV CPDOC (https://www18.fgv.br/CPDOC/acervo/arquivo-pessoal/lfl/textual/texto-do-embaixador-luiz-felipe-lampreia-sobre-a-politica-externa-do-governo-ernesto-geisel-intitulado-a-gestacao-do-pragmatismo-responsavel/)
+- Presidente Lula vai participar de fóruns em Porto Alegre e Davos (2005) — Agência Brasil (https://memoria.ebc.com.br/agenciabrasil/noticia/2005-01-05/presidente-lula-vai-participar-de-foruns-em-porto-alegre-e-davos)
+
+### Análises e pontos de vista
+- O que está por trás da mudança histórica de postura do Brasil em relação ao Mercosul — Diogo Schelp, Veja (19/12/2026) (https://veja.abril.com.br/economia/o-que-esta-por-tras-da-mudanca-historica-de-postura-do-brasil-em-relacao-ao-mercosul/)
+- Declaração Conjunta dos Líderes do Brasil, Canadá e México — Ministério das Relações Exteriores (15/12/2026) (https://www.gov.br/mre/pt-br/canais_atendimento/imprensa/notas-a-imprensa/declaracao-conjunta-dos-lideres-do-brasil-canada-e-mexico)
+- Guerras, tarifas e disputas geopolíticas: o cenário internacional que espera o Brasil em 2027 — Luciana Casemiro / Uriã Fancelli, Blog de Miriam Leitão, O Globo (25/12/2026) (https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/guerras-tarifas-e-disputas-geopoliticas-o-cenario-internacional-que-espera-o-brasil-em-2027.ghtml)</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>43:40</itunes:duration>
+      <itunes:image href="https://catu46.github.io/onko-chishin/cover.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Onko Chishin — quinta-feira, 24 de dezembro de 2026</title>
       <link>https://catu46.github.io/onko-chishin/</link>
